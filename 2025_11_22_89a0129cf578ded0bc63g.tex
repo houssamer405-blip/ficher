@@ -1,0 +1,304 @@
+% This LaTeX document needs to be compiled with XeLaTeX.
+\documentclass[10pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage{ucharclasses}
+\usepackage{amsmath}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage[version=4]{mhchem}
+\usepackage{stmaryrd}
+\usepackage{bbold}
+\usepackage[fallback]{xeCJK}
+\usepackage{polyglossia}
+\usepackage{fontspec}
+\IfFontExistsTF{Noto Serif CJK SC}
+{\setCJKmainfont{Noto Serif CJK SC}}
+{\IfFontExistsTF{STSong}
+  {\setCJKmainfont{STSong}}
+  {\IfFontExistsTF{Droid Sans Fallback}
+    {\setCJKmainfont{Droid Sans Fallback}}
+    {\setCJKmainfont{SimSun}}
+}}
+
+\setmainlanguage{english}
+\setotherlanguages{german}
+\IfFontExistsTF{CMU Serif}
+{\newfontfamily\lgcfont{CMU Serif}}
+{\IfFontExistsTF{DejaVu Sans}
+  {\newfontfamily\lgcfont{DejaVu Sans}}
+  {\newfontfamily\lgcfont{Georgia}}
+}
+\setDefaultTransitions{\lgcfont}{}
+
+\title{The existence analysis of solutions for initial value problems of nonlinear conformable fractional delayed differential equations }
+
+\author{王 森，蒋 威＊\\
+（安徽大学 数学科学学院，安徽 合肥 230601）}
+\date{}
+
+
+\begin{document}
+\maketitle
+
+
+\begin{abstract}
+In this paper，we establish several existence and uniqueness results of solutions for initial value problems of nonlinear fractional delayed differential equations in the sense of conformable frac－ tional derivative．The different results of existence of solutions are derived based on Banach fixed point theorem，Schauder fixed point theorem，successive approximations technique and the Gronwall inequal－ ity in the frame of conformable fractional integral，respectively．
+\end{abstract}
+
+Key words：existence and uniqueness；fixed point theorems；successive approximations technique； Gronwall inequality；conformable fractional calculus\\
+CLC number：O 175．1 Document code：A Article ID：1000－5137（2021）03－0362－14
+
+\section*{非线性适型分数阶时滞微分方程初值问题解的存在性分析 }
+
+
+\begin{abstract}
+摘 要：基于 Banach 不动点定理、Schauder 不动点定理、逐步逼近技巧和适型分数阶积分框架下的 Gronwall不等式等方法，建立了适型分数阶导数意义下的非线性分数阶时滞微分方程初值问题解的存在性和唯一性结果。
+\end{abstract}
+
+Received date：2019－12－20\\
+Foundation item：The National Natural Science Foundation of China（11371027）\\
+Biography：WANG Sen（1995－），male，graduate student，research area：functional differential equations．E－mail： wangsahu＠163．com\\
+＊Corresponding author：JIANG Wei（1959－），male，professor，research area：functional differential equations．E－ mail：jiangwei＠ahu．edu．cn
+
+引用格式：王森，蒋威．非线性适型分数阶时滞微分方程初值问题解的存在性分析［J］．上海师范大学学报（自然科学版），2021，50（3）：362－375．
+
+Citation format：WANG S，JIANG W．The existence analysis of solutions for initial value problems of nonlinear conformable fractional delayed differential equations［J］．Journal of Shanghai Normal University（Natural Sciences），2021， 50（3）：362－375．
+
+关键词：存在性和唯一性；不动点定理；逐步逼近技巧；Gronwall 不等式；适型分数阶微积分
+
+\section*{1 Introduction}
+Fractional calculus ${ }^{[1-2]}$ is a quite important branch of mathematical area and has been posed almost at the same time with the classical ones．There are several kinds of fractional operators that have been proposed so far， among which the well－known Grünwald－Letnikov，Riemann－Liouville，Caputo definitions，the newly defined by ATANGANA et al ${ }^{[3]}$ and CAPUTO et al ${ }^{[4]}$ ，Caputo－Hadamard ${ }^{[5-6]}$ derivatives，and so on．The unique property that these fractional calculi have in common may be the linearity，while not all these fractional derivatives obey the usual properties like the product rule，the chain rule，the Leibniz rule，etc．In order to overcome these or other difficulties， in 2014，KHALIL et al ${ }^{[7]}$ first introduced a new simple and well－behaved fractional derivative called conformable fractional derivative．It is defined just on the basic limit definition and satisfies almost all the classical properties that the first－order derivative holds．In 2015，ABDELJAWAD ${ }^{[8]}$ developed this new derivative further，he proposed many useful and valuable results about conformable fractional calculus．Since then，there have been more and more attentions ${ }^{[9-12]}$ paid on this new derivative，and many questions were solved by using this definition．Particularly， in 2019，KHALIL et al ${ }^{[13]}$ introduced the geometric meaning of conformable derivative via fractional cords．These works，to a large extent，strengthened our interest in proceeding on its study．
+
+LI et al ${ }^{[14]}$ studied the existence of solutions and Ulam＇s stability for the following conformable fractional differential equations with constant coefficients
+
+$$
+\left\{\begin{array}{l}
+T_{a}^{\alpha} x(t)=\lambda x(t)+f(t, x(t)), t \in(a, b] \text { or }(a, \infty), 0<\alpha<1 \\
+x(a)=x_{a}
+\end{array}\right.
+$$
+
+where $\lambda$ is a nonzero real number and $T_{t_{0}}^{\alpha} x(t)$ denotes the conformable fractional derivative（CFD）of $x(t)$ starting from $a$ of order $\alpha$（which is given in definition 1 ）and $f \in C([a, b] \times \mathbb{R}, \mathbb{R})$ ．
+
+By introducing the notion of tube solution，BAYOUR et al ${ }^{[15]}$ considered the existence of solution of the fol－ lowing local conformable fractional nonlinear differential equation
+
+$$
+\left\{\begin{array}{l}
+T_{a}^{\alpha} x(t)=f(t, x(t)), t \in(a, b], a>0,0<\alpha<1 \\
+x(a)=x_{0} .
+\end{array}\right.
+$$
+
+SOUAHI et al ${ }^{[16]}$ investigated the stability and asymptotic stability of the following conformable fractional－ order nonlinear systems by using Lyapunov function
+
+$$
+\left\{\begin{array}{l}
+T_{a}^{\alpha} x(t)=f(t, x(t)), t>a, 0<\alpha<1 \\
+x(a)=x_{0}
+\end{array}\right.
+$$
+
+In [17], the finite-time stability problem (FTSP) and finite-time boundedness problem (FTBP) of conformable fractional order linear systems were discussed via Lyapunov method and linear matrix inequalities (LMI).
+
+However, based on the above discussions and our range of knowledge, we find that no one has considered delay in the existence of solutions for conformable fractional differential equations, while delay is indispensable both in mathematical model and natural phenomena due to its memory effect in many practical systems. With this as the motivation, in this paper, we first consider a general class of nonlinear fractional functional differential equations (FFDEs) in the sense of CFD
+
+$$
+T_{t_{0}}^{\alpha} x(t)=f\left(t, x_{t}\right), 0<\alpha<1, t \in\left(t_{0}, t_{0}+T\right]
+$$
+
+with the initial condition
+
+$$
+x_{t_{0}}=\phi_{0} \in C_{\tau}
+$$
+
+Here $t_{0}$ is the initial time, $T$ is a positive real number, $C_{\tau}=C([-\tau, 0], \mathbb{R})$ denotes the space of continuously functions mapping the interval [ $-\tau, 0$ ] into $\mathbb{R}, \tau$ is a constant time delay and assumed that $0<\tau<T$ and $f \in C\left(\left[t_{0}, t_{0}+T\right] \times C_{\tau}, \mathbb{R}\right)$. For any element $\phi \in C_{\tau}$, define the norm as $\|\phi\|=\sup _{s \in[-\tau, 0]}|\phi(s)|$. Then $C_{\tau}$ is a Banach space. From [18-19], we know that $\phi(s)=x_{t}(s)=x(t+s), s \in[-\tau, 0]$, that is, $x_{t}$ denotes a translation of the restriction of $x$ to the interval $[t-\tau, t]$. Then the above initial value problem (IVP) can be rewritten as
+
+\[
+\left\{\begin{array}{l}
+T_{t_{0}}^{\alpha} x(t)=f\left(t, x_{t}\right), t \in\left(t_{0}, t_{0}+T\right]  \tag{1}\\
+x(t)=\phi_{0}(t), t \in\left[t_{0}-\tau, t_{0}\right]
+\end{array}\right.
+\]
+
+Then, by selecting the operator $f(t, \phi)=A \phi(0)+B \phi(-\tau)+f(t, \phi(0), \phi(-\tau))$, we further consider the existence and uniqueness of solutions of the following nonlinear fractional differential-difference equation in the frame of CFD
+
+\[
+\left\{\begin{array}{l}
+T_{t_{0}}^{\alpha} x(t)=A x(t)+B x(t-\tau)+f(t, x(t), x(t-\tau)), t \in\left(t_{0}, t_{0}+T\right]  \tag{2}\\
+x(t)=\phi(t), t \in\left[t_{0}-\tau, t_{0}\right]
+\end{array}\right.
+\]
+
+where $A, B$ are constant matrices, $f(t, x(t), x(t-\tau)) \in C\left(\left[t_{0}, t_{0}+T\right] \times \mathbb{R}^{n} \times \mathbb{R}^{n}, \mathbb{R}^{n}\right)$.\\
+This paper is organized as follows. In section 2, some basic definitions and useful lemmas are introduced. In section 3, by applying fixed point theorems, we establish the existence and uniqueness results of the solution to (1). The main purpose of section 4 is to build an existence and uniqueness result of solutions to (2). An illustrative example will be given in section 5 to verify our results.
+
+\section*{2 Preliminaries}
+This section collects some basic definitions and necessary lemmas.
+
+Definition 1 ${ }^{[4]}$ Let $f:[a,+\infty) \rightarrow \mathbb{R}$ be a function. Then the CFD starting from $a$ of $f$ of order $\alpha, 0<\alpha \leqslant 1$, is defined by
+
+$$
+T_{a}^{\alpha} f(t)=\lim _{h \rightarrow 0} \frac{f\left(t+h(t-a)^{1-\alpha}\right)-f(t)}{h}, \quad t>a
+$$
+
+Lemma $1{ }^{[4]}$ Let $\alpha \in(0,1]$. If $f$ is differentiable, then the following relationship between the CFD and the classical first-order derivative holds
+
+$$
+T_{a}^{\alpha} f(t)=(t-a)^{1-\alpha} f^{\prime}(t)
+$$
+
+Definition $2{ }^{[4]}$ Let $f:[a,+\infty) \rightarrow \mathbb{R}$ be a function. Then the conformable fractional integral (CFI) starting from $a$ of $f$ of order $\alpha, 0<\alpha \leqslant 1$, is defined by
+
+$$
+I_{a}^{\alpha} f(t)=\int_{a}^{t} f(s) \mathrm{d}_{\alpha}(s, a)=\int_{a}^{t} f(s)(s-a)^{\alpha-1} \mathrm{~d} s
+$$
+
+provided that the Riemann improper integral exists.\\
+Lemma $2{ }^{[4]}$ Let $\alpha \in(0,1]$ and $f$ be a continuous function on $[a,+\infty)$. Then for all $t>a$, we have
+
+$$
+T_{a}^{\alpha} I_{a}^{\alpha} f(t)=f(t)
+$$
+
+Further, if $f$ is differentiable, then
+
+$$
+I_{a}^{\alpha} T_{a}^{\alpha} f(t)=f(t)-f(a)
+$$
+
+Definition 3 ${ }^{[4-5]}$ For every $t \geqslant a$, the conformable fractional exponential function (CFEF) is defined by
+
+$$
+E_{\alpha}(\lambda, t-a)=\exp \left[\lambda \cdot \frac{(t-a)^{\alpha}}{\alpha}\right]=\sum_{k=0}^{\infty} \frac{\lambda^{k}(t-a)^{\alpha k}}{\alpha^{k} k!}
+$$
+
+where $0<\alpha \leqslant 1$, and $\lambda \in \mathbb{R}$.\\
+Lemma 3 ${ }^{[4]}$ (conformable gronwall integral inequality) Let $r(t)$ be a continuous, nonnegative function on $[a, b)$ ( for some $b \leqslant+\infty$ ) and let $\xi, \eta$ be two nonnegative constants such that
+
+$$
+r(t) \leqslant \xi+\eta \int_{a}^{t} r(s) \mathrm{d}_{\alpha}(s, a)=\xi+\eta I_{a}^{\alpha} r(t)
+$$
+
+on this interval. Then the following inequality holds
+
+$$
+r(t) \leqslant \xi E_{\alpha}(\eta, t-a)
+$$
+
+Lemma4 ${ }^{[20]}$ (Banach fixed point theorem) Assume that $D$ is a non-empty closed subset in Banach space $E$ and $T: D \rightarrow D$ is a contraction, that is, for any $x, y \in D$
+
+$$
+|T x-T y| \leqslant \lambda|x-y|, \lambda \in[0,1)
+$$
+
+Then there exists a unique $z \in D$ such that $T z=z$, that is, $T$ has a unique fixed point $z$ in $D$.\\
+Lemma $5{ }^{[20]}$ (Schauder fixed point theorem) Assume that $K$ is a bounded, closed and convex set in Banach space $E$ and $P: K \rightarrow K$ is completely continuous. Then there exists $z \in K$ such that $P z=z$, that is, $P$ has a fixed point in $K$.
+
+\section*{3 Existence of solutions for (1)}
+This section is devoted to the establishment of existence and uniqueness results about the solutions of (1). Our approaches are based upon the fixed point theorems and successive approximations technique. We first give the concept of a solution of (1).
+
+Definition 4 A function $x$ is said to be the solution of (1), if $x$ satisfies $T_{t_{0}}^{\alpha} x(t)=f\left(t, x_{t}\right), t \in\left(t_{0}, t_{0}+T\right]$ and $x_{t_{0}}=\phi_{0}$.
+
+Remark 1 According to lemma 2, under the assumption that the function $x$ is differentiable on $\left(t_{0}, t_{0}+T\right]$, it holds that
+
+$$
+T_{t_{0}}^{\alpha} x(t)=\left(t-t_{0}\right)^{1-\alpha} x^{\prime}(t), t \in\left(t_{0}, t_{0}+T\right]
+$$
+
+and hence, (1) becomes
+
+
+\begin{equation*}
+x^{\prime}(t)=\left(t-t_{0}\right)^{\alpha-1} f\left(t, x_{t}\right), t \in\left(t_{0}, t_{0}+T\right] \tag{3}
+\end{equation*}
+
+
+This implies that the FFDE (1) is translated into an integer-order delay differential equation with variable coefficient (3), in which the state delay is contained in the nonlinear part of the equation. Thus it is difficult to study and find the existence results of the solutions. Therefore, as the method used in the cases of classical FFDEs described by Riemann-Liouville or Caputo derivative, we first apply the lemma 2 to transfer (1) into the following equivalent integral equation
+
+\[
+x(t)=\left\{\begin{array}{l}
+\phi_{0}\left(t_{0}\right)+\int_{t_{0}}^{t}\left(s-t_{0}\right)^{\alpha-1} f\left(s, x_{s}\right) \mathrm{d} s, t \in\left[t_{0}, t_{0}+T\right]  \tag{4}\\
+\phi_{0}(t), t \in\left[t_{0}-\tau, t_{0}\right]
+\end{array}\right.
+\]
+
+Thus, every solution of (4) is also a solution of (1) and vice versa.\\
+Let $\rho$ be a given positive constant. Define the set $C_{\rho}=\left\{\phi \in C_{\tau}:\|\phi\| \leqslant \rho\right\}$. Before giving the main results, we propose the following hypotheses in this section.\\
+$\left(\mathrm{H}_{1}\right): f\left(t, \phi_{0}\right) \in C\left(\left[t_{0}, t_{0}+T\right] \times C_{\tau}, \mathbb{R}\right)$.\\
+$\left(\mathrm{H}_{2}\right)$ : There exists a positive continuous function $\beta(t)$ such that
+
+$$
+\left|f\left(t, \phi_{1}\right)-f\left(t, \phi_{2}\right)\right| \leqslant \beta(t)\left\|\phi_{1}-\phi_{2}\right\|, t \in\left[t_{0}, t_{0}+T\right], \phi_{1}, \phi_{2} \in C_{\tau}
+$$
+
+$\left(\mathrm{H}_{3}\right)$ : There exists a positive constant $\lambda$ such that $I_{t_{0}}^{\alpha} \beta(t) \leqslant \lambda<1$.\\
+$\left(\mathrm{H}_{4}\right): f\left(t, \phi_{0}\right) \in C\left(\left[t_{0}, t_{0}+T\right] \times C_{\rho}, \mathbb{R}\right)$.\\
+$\left(\mathrm{H}_{5}\right)$ : There exists a positive constant $L$ such that
+
+$$
+|f(t, u)-f(t, v)| \leqslant L\|u-v\|, t \in\left[t_{0}, t_{0}+T\right], u, v \in C_{\rho}
+$$
+
+Firstly, we utilize the Banach fixed point theorem to establish the following theorem of existence and uniqueness of solutions for IVP (1).
+
+Theorem 1 Suppose that $\left(\mathrm{H}_{1}\right),\left(\mathrm{H}_{2}\right)$ and $\left(\mathrm{H}_{3}\right)$ are satisfied. Then, there exists a unique solution for the IVP (1) on the interval $\left[t_{0}-\tau, t_{0}+T\right]$.
+
+Proof We define an operator $M: C\left(\left[t_{0}-\tau, t_{0}+T\right], \mathbb{R}\right) \rightarrow C\left(\left[t_{0}-\tau, t_{0}+T\right], \mathbb{R}\right)$ as
+
+$$
+(M x)(t)=\left\{\begin{array}{l}
+\phi_{0}\left(t_{0}\right)+\int_{t_{0}}^{t}\left(s-t_{0}\right)^{\alpha-1} f\left(s, x_{s}\right) \mathrm{d} s, t \in\left[t_{0}, t_{0}+T\right] \\
+\phi_{0}(t), t \in\left[t_{0}-\tau, t_{0}\right]
+\end{array}\right.
+$$
+
+Furthermore, we define the function $y(\cdot):\left[t_{0}-\tau, t_{0}+T\right] \rightarrow \mathbb{R}$ as
+
+$$
+y(t)=\left\{\begin{array}{l}
+\phi_{0}\left(t_{0}\right), t \in\left[t_{0}, t_{0}+T\right] \\
+\phi_{0}(t), t \in\left[t_{0}-\tau, t_{0}\right]
+\end{array}\right.
+$$
+
+then $y_{t_{0}}=\phi_{0}$. Next, we introduce the zero initial conditions. If the function $x(\cdot)$ satisfies (4), we may set the function $z(\cdot):\left[t_{0}, t_{0}+T\right] \rightarrow \mathbb{R}$ as
+
+$$
+z(t)=x(t)-y(t), t \in\left[t_{0}, t_{0}+T\right]
+$$
+
+which implies $x_{t}=y_{t}+z_{t}$ for every $t \in\left[t_{0}, t_{0}+T\right]$, then the function $z(\cdot)$ satisfies
+
+$$
+z(t)=\int_{t_{0}}^{t}\left(s-t_{0}\right)^{\alpha-1} f\left(s, y_{s}+z_{s}\right) \mathrm{d} s, t \in\left[t_{0}, t_{0}+T\right]
+$$
+
+with the zero initial condition
+
+$$
+z_{t_{0}}=0
+$$
+
+In order to apply the Banach fixed point theorem, we define the set $C_{0}$ as
+
+$$
+C_{0}=\left\{z \in C\left(\left[t_{0}, t_{0}+T\right], \mathbb{R}\right): z_{t_{0}}=0\right\}
+$$
+
+with the norm
+
+$$
+\|z\|_{0}=\sup _{t \in\left[t_{0}, t_{0}+T\right]}|z(t)|, z \in C_{0}
+$$
+
+Then $C_{0}$ is a Banach space. We further define another operator $N: C_{0} \rightarrow C_{0}$ as
+
+
+\begin{equation*}
+(N z)(t)=\int_{t_{0}}^{t}\left(s-t_{0}\right)^{\alpha-1} f\left(s, y_{s}+z_{s}\right) \mathrm{d} s, t \in\left[t_{0}, t_{0}+T\right] \tag{5}
+\end{equation*}
+
+
+
+\end{document}
