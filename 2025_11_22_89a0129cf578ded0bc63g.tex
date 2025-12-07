@@ -121,13 +121,20 @@ x(t)=\phi_{0}(t), t \in\left[t_{0}-\tau, t_{0}\right]
 \end{array}\right.
 \]
 
-Then, by selecting the operator $f(t, \phi)=A \phi(0)+B \phi(-\tau)+f(t, \phi(0), \phi(-\tau))$, we further consider the existence and uniqueness of solutions of the following nonlinear fractional differential-difference equation in the frame of CFD
+Operator selected: 
+\[
+f(t, \phi) = A \phi(0) + B \phi(-\tau) + f_1(t, \phi(0), \phi(-\tau)),
+\] 
+
+We study the existence and uniqueness of solutions of the following \textbf{nonlinear fractional differential-delay equation} in the framework of Caputo Fractional Derivative (CFD):
 
 \[
-\left\{\begin{array}{l}
-T_{t_{0}}^{\alpha} x(t)=A x(t)+B x(t-\tau)+f(t, x(t), x(t-\tau)), t \in\left(t_{0}, t_{0}+T\right]  \tag{2}\\
-x(t)=\phi(t), t \in\left[t_{0}-\tau, t_{0}\right]
-\end{array}\right.
+\left\{
+\begin{array}{l}
+T_{t_0}^{\alpha} x(t) = A x(t) + B x(t-\tau) + f_1(t, x(t), x(t-\tau)), \quad t \in (t_0, t_0 + T], \tag{2'} \\[1ex]
+x(t) = \phi(t), \quad t \in [t_0 - \tau, t_0]
+\end{array}
+\right.
 \]
 
 where $A, B$ are constant matrices, $f(t, x(t), x(t-\tau)) \in C\left(\left[t_{0}, t_{0}+T\right] \times \mathbb{R}^{n} \times \mathbb{R}^{n}, \mathbb{R}^{n}\right)$.\\
